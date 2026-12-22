@@ -26,6 +26,11 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps
 
+      - name: Fix icon format
+        run: |
+          sudo apt-get update && sudo apt-get install -y imagemagick
+          convert icon.png -resize 1024x1024! PNG32:icon.png
+
       - name: Prebuild Android project
         run: npx expo prebuild --platform android --clean
 
