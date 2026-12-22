@@ -2,7 +2,8 @@ name: Build Presupuestador Pro Demo APK
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, master, principal ]
+
   workflow_dispatch:
 
 jobs:
