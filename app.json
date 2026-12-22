@@ -1,18 +1,27 @@
 {
   "expo": {
-    "name": "Presupuestador Pro Demo",
+    "name": "Presupuestador Pro",
     "slug": "presupuestador-pro-demo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./icon.png",
     "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1D4ED8"
+    },
     "android": {
       "package": "com.evsoluciones.presupuestadorpro.demo",
       "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./icon.png",
-        "backgroundColor": "#0F172A"
-      }
+        "backgroundColor": "#1D4ED8"
+      },
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
     }
   }
 }
